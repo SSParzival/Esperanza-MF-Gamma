@@ -4,11 +4,12 @@
 **Afiliación:** Instituto de Ingeniería Matemática y Computacional, Pontificia Universidad Católica de Chile  
 **Evento:** XXII Escuela de Verano en Matemáticas Discretas (UAI, Campus Viña del Mar, enero de 2027)
 
-## Artículo completo
+## Artículo y póster
 
-El artículo completo con motivación, demostraciones analíticas (reducción de Rao–Blackwell, propiedades de $\mu_{\mathrm{unif}}$, límites exactos en $\gamma \to 0^+$, $\ell \to \infty$ y $\gamma \to \infty$, y corolario de sobre-muestreo extremo), tablas extendidas y discusión está disponible en:
+El artículo completo con motivación, demostraciones analíticas (reducción de Rao–Blackwell, propiedades de $\mu_{\mathrm{unif}}$, límites exactos en $\gamma \to 0^+$, $\ell \to \infty$ y $\gamma \to \infty$, y corolario de sobre-muestreo extremo), tablas extendidas y discusión, junto con el póster final en formato A1, están disponibles en:
 
-- **[paper_monofacts_pareto.pdf](paper_monofacts_pareto.pdf)**
+- **[paper_monofacts_pareto.pdf](paper_monofacts_pareto.pdf)** (artículo completo)
+- **[poster_monofacts_pareto_A1.pdf](poster_monofacts_pareto_A1.pdf)** (póster A1)
 
 ## Resumen
 
@@ -17,6 +18,7 @@ Este estudio caracteriza la aplicación $\gamma \mapsto \mathbb{E}_\gamma[\wideh
 ## Estructura del repositorio
 
 - `paper_monofacts_pareto.pdf`: artículo completo sincronizado con el póster A1.
+- `poster_monofacts_pareto_A1.pdf`: póster final en tamaño A1 (XXII Escuela de Verano en Matemáticas Discretas 2027).
 - `config_simulacion.json`: parámetros únicos de configuración de las simulaciones.
 - `src/`:
   - `modelo_mf.py`: evaluación numéricamente estable en escala logarítmica desplazada, acumulación incremental por bloques y detección suave de inflexiones.
