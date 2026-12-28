@@ -1,0 +1,58 @@
+{
+  "seed": 20260620,
+  "gamma_focus": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "curva_principal": {
+    "ell": 100,
+    "m": 120,
+    "n_rep": 250000,
+    "chunk_size": 25000
+  },
+  "curvas_m": {
+    "ell": 100,
+    "m_values": [10, 20, 40, 60, 80, 120, 180, 250, 400, 650, 1000],
+    "n_rep": 120000,
+    "chunk_size": 20000
+  },
+  "curvas_ell": {
+    "m": 120,
+    "ell_values": [10, 20, 40, 60, 80, 120, 180, 250, 400, 650, 1000],
+    "n_rep": 100000,
+    "chunk_size": 20000
+  },
+  "grilla_gamma_m": {
+    "ell": 100,
+    "gamma_min": 0.2,
+    "gamma_max": 14.0,
+    "gamma_points": 140,
+    "m_min": 5,
+    "m_max": 2000,
+    "m_points": 90,
+    "n_rep": 80000,
+    "chunk_size": 20000
+  },
+  "grilla_gamma_ell": {
+    "m": 120,
+    "gamma_min": 0.2,
+    "gamma_max": 14.0,
+    "gamma_points": 120,
+    "ell_min": 5,
+    "ell_max": 2000,
+    "ell_points": 70,
+    "n_rep": 60000,
+    "chunk_size": 15000
+  },
+  "grilla_general": {
+    "gamma_min": 0.25,
+    "gamma_max": 12.0,
+    "gamma_points": 80,
+    "m_min": 5,
+    "m_max": 2000,
+    "m_points": 45,
+    "ell_min": 5,
+    "ell_max": 2000,
+    "ell_points": 36,
+    "n_rep": 50000,
+    "chunk_size": 10000
+  },
+  "export_latex_dir": "../compartido/generado"
+}
