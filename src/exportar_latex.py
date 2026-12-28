@@ -714,6 +714,33 @@ def write_macros_and_tables(
     p_t3.write_text("\n".join(t3_lines) + "\n", encoding="utf-8")
     written.append(p_t3)
 
+    # ------------------------------------------------------------------
+    # 5. tablas/tabla_regimenes_poster.tex (compacta para Col. 3 Póster A1)
+    # ------------------------------------------------------------------
+    t4_lines = [
+        "% Autogenerado por exportar_latex.py",
+        r"\begin{tabular}{@{}rrrrrr@{}}",
+        r"\toprule",
+        r"$c$ & $\mu_{\mathrm{unif}}$ & $\gamma^*$ & $\max_\gamma \mathbb{E}_\gamma[\widehat{\mathrm{MF}}(S)]$ & Factor & $\mathbb{E}_{\gamma^*}[\widehat{\mathrm{MF}}_{\mathrm{GT}}(S)]$ \\",
+        r"\midrule",
+    ]
+    for r in regime_rows:
+        if r["m"] not in (120, 250, 400, 650, 1000):
+            continue
+        g_txt = r"$\infty$" if r["is_bound"] else f"${r['gamma_star']:.2f}$"
+        fac_txt = r"$1.0\times$" if r["is_bound"] else f"${r['gain_ratio']:.1f}\\times$" if r["gain_ratio"] < 100 else f"${r['gain_ratio']:.0f}\\times$"
+        gt_val = r["e_max"] / r["ratio"]
+        t4_lines.append(
+            f"${r['ratio']:.2f}$ & ${r['u_val']:.4f}$ & {g_txt} & ${r['e_max']:.4f}$ & {fac_txt} & ${gt_val:.4f}$ \\\\"
+        )
+    t4_lines += [
+        r"\bottomrule",
+        r"\end{tabular}",
+    ]
+    p_t4 = tables_out / "tabla_regimenes_poster.tex"
+    p_t4.write_text("\n".join(t4_lines) + "\n", encoding="utf-8")
+    written.append(p_t4)
+
     return written
 
 

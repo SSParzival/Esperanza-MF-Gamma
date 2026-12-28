@@ -96,7 +96,7 @@ def make_psi_plot(out_path: Path, c_crit: float, poster: bool = False) -> None:
     if not poster:
         specs.append((6.00, "#6B46C1", "-", r"$c=6.00$ ($19.4\times$ unif.)"))
 
-    fig, ax = plt.subplots(figsize=(9.4, 4.9) if poster else (6.6, 3.75))
+    fig, ax = plt.subplots(figsize=(9.4, 5.5) if poster else (6.6, 3.75))
     for c_val, color, ls, label in specs:
         ys = np.array([psi(float(g), c_val) for g in gammas])
         u = c_val * np.exp(-c_val)
@@ -163,10 +163,10 @@ def make_transition_plot(
             fin_g.append(float(rb["gamma"]))
             fin_e.append(float(rb["E_MF"]))
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.4, 4.4) if poster else (7.0, 3.35))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.4, 5.3) if poster else (7.0, 3.35))
     lw_main = 2.6 if poster else 2.0
-    leg_fs = 8.9 if poster else 6.8
-    ann_fs = 9.0 if poster else 6.8
+    leg_fs = 9.5 if poster else 6.8
+    ann_fs = 9.5 if poster else 6.8
 
     # Panel izquierdo: salto de primer orden en gamma*(c)
     ax1.plot(cs_sub, g_stars, color=UC_RED, lw=lw_main, label=r"$\gamma^*(c)$ ($\ell\to\infty$)")
